@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "your-secretary": {
+      "type": "http",
+      "url": "https://mcp.your-secretary.com/claude"
+    }
+  }
+}

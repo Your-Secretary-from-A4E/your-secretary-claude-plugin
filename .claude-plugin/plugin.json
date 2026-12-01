@@ -1,0 +1,15 @@
+{
+  "name": "your-secretary",
+  "displayName": "Your Secretary",
+  "version": "0.1.0",
+  "description": "Search open funding calls, grants, fellowships and committee, panel and board seats that fit your role and interests. Your Secretary sends the results as a brief to your email address after you confirm it.",
+  "author": {
+    "name": "Analytics 4 Everyone LLC",
+    "email": "contact@your-secretary.com",
+    "url": "https://your-secretary.com"
+  },
+  "homepage": "https://your-secretary.com",
+  "privacyPolicyUrl": "https://your-secretary.com/privacy",
+  "license": "MIT",
+  "keywords": ["grants", "funding", "board seats", "committees", "opportunities"]
+}
