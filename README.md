@@ -9,11 +9,11 @@ Ask Claude for a brief of open funding calls, grants, fellowships and committee,
 
 Nothing is prepared until you open the confirmation email and select **Prepare my sample**. The brief then arrives by email a few minutes later as a link to a private page, which is deleted after five days. Each opportunity shows who can apply and links to its original source. The brief is not shown in the chat, and no account is created.
 
-Each email address can receive two sample briefs. After that, create an account at https://your-secretary.com, then ask Claude again and choose Connect when it offers it.
+Each email address can receive two sample briefs. After that, if you already have an account, ask Claude for your own brief and choose Connect when it offers it. If you don't have one, create an account at https://your-secretary.com first.
 
 ## With an account
 
-If you have a single-user account on https://your-secretary.com, ask Claude for your brief. The first time, Claude asks you to connect. You sign in on the Your Secretary page and select Allow, and Claude carries on. Your brief is matched to the interests saved in your account and shown in the chat, and a copy can also go to your email. It lists open funding calls and committee, panel and board seats, as in these examples.
+If you have a single-user account on https://your-secretary.com, ask Claude for your brief. The first time, Claude asks you to connect. You sign in on the Your Secretary page and select Allow, and Claude carries on. Your brief is matched to the interests saved in your account. It is not shown at once, so ask Claude again in 5 to 10 minutes and it shows the brief in the chat. A confirmed address also gets an email copy. It lists open funding calls and committee, panel and board seats, as in these examples.
 
 - https://your-secretary.com/example-brief-board-candidate
 - https://your-secretary.com/example-brief-startup-founder
