@@ -1,7 +1,7 @@
 {
   "name": "your-secretary",
   "displayName": "Your Secretary",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search open funding calls, grants, fellowships and committee, panel and board seats that fit your role and interests. With a Your Secretary account, your brief is shown in the chat. Without one, a sample brief goes to your email address after you confirm it.",
   "author": {
     "name": "Analytics 4 Everyone LLC",
@@ -9,7 +9,11 @@
     "url": "https://your-secretary.com"
   },
   "homepage": "https://your-secretary.com",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/mohamedfarag/your-secretary-claude-plugin",
+  "supportUrl": "https://your-secretary.com/contact",
   "privacyPolicyUrl": "https://your-secretary.com/privacy",
+  "termsOfServiceUrl": "https://your-secretary.com/terms",
   "license": "MIT",
   "keywords": ["grants", "funding", "board seats", "committees", "opportunities"]
 }
