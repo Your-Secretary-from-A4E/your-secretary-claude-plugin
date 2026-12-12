@@ -43,3 +43,4 @@ When the person asks whether this sample brief is ready, call `check_brief_reque
 - Request a sample brief only for the person's own address.
 - The tools send no application and buy nothing. Don't say that an application was submitted.
 - For a general question about grants or boards, answer without the tools.
+- The connector works in Claude on the web, in the desktop app and in the mobile apps. It does not work in Claude Code, which calls it from the person's own computer. If a call is refused while you run in Claude Code, tell the person to use Claude on the web, desktop or mobile, and don't retry the call.

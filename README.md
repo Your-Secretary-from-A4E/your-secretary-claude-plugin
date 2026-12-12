@@ -28,7 +28,7 @@ You can disconnect at any time from your account page under Connected apps.
 2. Open the plugin's **Connectors** tab and connect **your-secretary**. A brief by email needs no sign-in, and Claude asks you to sign in only when you request the brief for your account.
 3. Ask Claude, for example, "Ask Your Secretary to send me a brief of open funding calls for my role." With an account, ask "Get my opportunity brief from Your Secretary."
 
-The connector answers calls that come from Claude on the web, in the desktop app and in the mobile apps.
+The connector answers calls that come from Claude on the web, in the desktop app and in the mobile apps. It does not work in Claude Code, because Claude Code calls the connector from your own computer and the connector accepts calls from Anthropic's servers only.
 
 ## What it contains
 

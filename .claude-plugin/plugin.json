@@ -1,7 +1,7 @@
 {
   "name": "your-secretary",
   "displayName": "Your Secretary",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Search open funding calls, grants, fellowships and committee, panel and board seats that fit your role and interests. With a Your Secretary account, your brief is shown in the chat. Without one, a sample brief goes to your email address after you confirm it.",
   "author": {
     "name": "Analytics 4 Everyone LLC",
